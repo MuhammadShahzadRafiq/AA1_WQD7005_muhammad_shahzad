@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-11-28T11:44:49.178959Z",
+  "_captured_run_id": "r_af249069a52d4dfd957dd0df3425407d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "20 rows created in TST.ECOM",
+    "TST.ECOM data set was successfully created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
