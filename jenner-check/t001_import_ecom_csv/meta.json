@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_ecom_csv",
+  "source_file": "Code and Scripts/Code_to_covert_Excel_to_SasFormat.sas",
+  "source_blob_sha": "eb8c9299c598fc8c071c7b070076970e52ee5610",
+  "source_commit": "2ee2e9bab7a9177111891d036dceaad6c0fe2341",
+  "notes": "PROC IMPORT of the e-commerce CSV; paths made relative, 20-row sample of the CSV written by autoexec; PROC IMPORT step unchanged."
+}
